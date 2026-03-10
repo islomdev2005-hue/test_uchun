@@ -36,3 +36,8 @@ class BlogDeleteView(DeleteView):
     model = Post
     template_name = 'delete.html'
     success_url = reverse_lazy('home')
+
+
+class Salom(UpdateView):
+    model = Post
+    template_name = 'salom.html'
